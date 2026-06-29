@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Navigation_STATEMENT_Task_7</string>
+    <string name="registro">Registro</string>
+    <string name="irRegistro">Ir al Inicio</string>
+    <string name="exit">Salir</string>
+    <string name="guardar">Guardar</string>
+    <string name="saludo">Bienvenido a la App!!!</string>
+    <string name="mesageFinal">Gracias por usar la app</string>
+    <string name="finalMsg">No te pierdas el siguiente episodio: Saitama corre al súper por las rebajas
+        mientras ¡Bobobo desafía a Saitama
+        a una batalla de peinados con espaguetis! Contra unos motoristas ¿cebollas? Ni idea
+        de como va a termina la cosa.</string>
+    <string name="camposVacios">Por favor, completa todos los campos.</string>
+    <string name="selecionOp">Por favor, selecciona una opción.</string>
+    <string name="selecionCat">Selecciona una categoría de anime que te guste:</string>
+    <string name="nomText">Nombre</string>
+    <string name="email">Correo Electrónico</string>
+    <string name="resumenReg">Resumen del Registro:</string>
+    <string name="newReg">Nuevo Registro</string>
+    <string name="nomText2">Nombre:</string>
+    <string name="correo">Correo:</string>
+    <string name="categoria">Categoría:</string>
+    <string-array name="radio_options">
+        <item>Shonen - Aventuras y acción para adolescentes</item>
+        <item>Seinen - Historias maduras para adultos jóvenes</item>
+        <item>Josei - Relaciones realistas dirigidas a mujeres adultas</item>
+        <item>Kodomo - Contenido ligero y educativo para niños</item>
+        <item>Romance - Historias centradas en el amor</item>
+        <item>Comedia - Anime para hacer reír</item>
+        <item>Acción - Batallas y energía intensa</item>
+        <item>Fantasía - Mundos mágicos y sobrenaturales</item>
+    </string-array>
+</resources>
